@@ -4,6 +4,9 @@ Check out the website here:
 
 https://khoalephysics.github.io/Dang-Khoa-Le.Physics/
 
+Check out how many people access the website:
+
+https://khoaphysics.goatcounter.com
 
 ## Structure
 
